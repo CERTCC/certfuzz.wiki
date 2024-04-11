@@ -1,4 +1,4 @@
-The following vulnerabilities were found using BFF
+The following vulnerabilities were found using BFF on Linux or Mac
 
 - [Xpdf and poppler contain multiple vulnerabilities in the processing of JBIG2 data](https://www.kb.cert.org/vuls/id/196617)
 - [Adobe Reader contains multiple vulnerabilities in the processing of JPX data](https://www.kb.cert.org/vuls/id/568153)
@@ -12,3 +12,28 @@ The following vulnerabilities were found using BFF
 - [Apple Mac OS X CoreText embedded font vulnerability](https://www.kb.cert.org/vuls/id/410281)
 - [Oracle Outside In 8.5.2 contains multiple stack buffer overflows](https://www.kb.cert.org/vuls/id/916896)
 - [Steam Counter Strike BSP map file stack buffer overflow](https://hernan.de/blog/2017/07/07/lock-and-load-exploiting-counter-strike-via-bsp-map-files/)
+
+The following vulnerabilities were found using BFF for Windows (Formerly known as FOE)
+
+- [Apple QuickTime JPEG2000 heap buffer overflow](https://www.kb.cert.org/vuls/id/309873)
+- [Oracle Outside In contains exploitable vulnerabilities in Lotus 123 and Microsoft CAB file parsers](https://www.kb.cert.org/vuls/id/520721)
+- [Oracle Outside In CorelDRAW file parser stack buffer overflow](https://www.kb.cert.org/vuls/id/103425)
+- [Windows font library file buffer overflow](https://www.kb.cert.org/vuls/id/619281)
+- [Microsoft Windows TrueType font array indexing vulnerability](https://www.kb.cert.org/vuls/id/675073)
+- [Microsoft Office Publisher contains multiple exploitable vulnerabilities](https://www.kb.cert.org/vuls/id/361441)
+- [Google Chrome multiple vulnerabilities](https://www.kb.cert.org/vuls/id/258423)
+- [Adobe Flash memory corruption vulnerability](https://www.kb.cert.org/vuls/id/812969)
+- [Adobe Shockwave 11.5.9.615 contains multiple memory corruption vulnerabilities](https://www.kb.cert.org/vuls/id/189929)
+- [Adobe Reader and Acrobat font memory corruption vulnerability](https://www.kb.cert.org/vuls/id/264729)
+- [LibreOffice 3.3 'Lotus Word Pro' document import filter contains multiple vulnerabilities](https://www.kb.cert.org/vuls/id/953183)
+- [Microsoft Office uninitialized object pointer vulnerability](https://www.kb.cert.org/vuls/id/909022)
+- [Autonomy Keyview IDOL contains multiple vulnerabilities in file parsers](https://www.kb.cert.org/vuls/id/126159)
+- [Iceni products PDF parser stack buffer overflow](https://www.kb.cert.org/vuls/id/225833)
+- [Oracle Outside In contains an exploitable vulnerability in Lotus 123 v4 parser](https://www.kb.cert.org/vuls/id/738961)
+- [Adobe Shockwave 11.6.7.637 contains multiple exploitable vulnerabilities](https://www.kb.cert.org/vuls/id/872545)
+- [Symantec Antivirus products fail to properly handle CAB files](https://www.kb.cert.org/vuls/id/985625)
+- [Nuance PDF viewing products contain multiple vulnerabilities](https://www.kb.cert.org/vuls/id/248449)
+- [Autonomy Keyview IDOL contains multiple vulnerabilities in file parsers](https://www.kb.cert.org/vuls/id/849841)
+- [AT&T Connect Participant Application for Windows v9.5.35 contains a stack-based buffer overflow vulnerability](https://www.kb.cert.org/vuls/id/346278)
+- [J2k-Codec contains multiple exploitable vulnerabilities](https://www.kb.cert.org/vuls/id/345337)
+- [Microsoft Office file format converter memory corruption vulnerability](https://www.kb.cert.org/vuls/id/882841)
