@@ -1,3 +1,7 @@
+**Note**: Prior to version v2.8, BFF for Windows was known as the Failure Observation Engine (FOE). We've merged the release notes from both products here since they eventually converged in BFF v2.8.
+
+---
+
 ## BFF 2.7 (September 23, 2013)
 
 ### Virtual Machine changes
