@@ -16,6 +16,16 @@ https://vuls.cert.org/confluence/display/tools/CERT+BFF+-+Basic+Fuzzing+Framewor
 - [Visualizing CERT BFF String Minimization](https://insights.sei.cmu.edu/cert/2016/06/visualizing-cert-bff-string-minimization.html) - June 6, 2016
 - [Announcing CERT Basic Fuzzing Framework Version 2.8](https://insights.sei.cmu.edu/blog/announcing-cert-basic-fuzzing-framework-version-28/)
 
+## Other Links
+
+- [CERT Basic Fuzzing Framework BFF - GitHub](https://github.com/CERTCC/certfuzz)
+- [Samiux's Blog: HOWTO : CERT Basic Fuzzing Framework (BFF) on Ubuntu Desktop 12.04 LTS](http://samiux.blogspot.com/2013/06/howto-cert-basic-fuzzing-framework-bff.html)
+- [BFF 2.0 ImageMagick Fuzz Run Tutorial - YouTube](https://www.youtube.com/watch?v=SDsMKDcvOr0)
+- [[PDF] Fuzz Testing for Dummies - ](https://fuzzinginfo.files.wordpress.com/2012/05/ag_16b_icsjwg_spring_2011_conf_manion_orlando.pdf)
+- [fuzzing.info](http://fuzzing.info/)
+- [New CERT Tools Help Developers Find Vulnerabilities](http://www.securityweek.com/new-cert-tools-help-developers-find-vulnerabilities)
+- [Guide to setting up BFF using VirtualBox on Ubuntu 10.04](http://ubuntuforums.org/archive/index.php/t-2143582.html)
+
 ## Acknowledgements 
 
 - The CERT Basic Fuzzing Framework (BFF) contains code by Allen D. Householder and Will Dormann
