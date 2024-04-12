@@ -12,7 +12,7 @@ The following are some of the specific features that are available in BFF:
 * Online machine learning is applied to fuzzing parameter and input file selection to improve the efficacy of the campaign.
 * Crash severity/exploitability triage is provided.
 
-At the CERT/CC, we have used the BFF infrastructure to find a number of critical vulnerabilities in products such as Adobe Reader and Flash Player; Foxit Reader; Apple QuickTime, Preview, and Mac OS X; Xpdf; Poppler; FFmpeg; JasPer; Wireshark; VMware VMnc video codec; the Indeo video codec; and many others. See[Public Vulnerabilities Discovered Using BFF]()
+At the CERT/CC, we have used the BFF infrastructure to find a number of critical vulnerabilities in products such as Adobe Reader and Flash Player; Foxit Reader; Apple QuickTime, Preview, and Mac OS X; Xpdf; Poppler; FFmpeg; JasPer; Wireshark; VMware VMnc video codec; the Indeo video codec; and many others. See [[Public Vulnerabilities Discovered Using BFF]]
 
 Source code for BFF and FOE can be found at https://github.com/CERTCC/certfuzz
 
